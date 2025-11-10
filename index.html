@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+            background-color: #8b8b8b;
+        }
+
+        .container{
+            background: linear-gradient(to right, #3d3d3d, #222121);
+            color: #ddd;
+            padding: 40px 40px;
+            text-align: center;
+            border: none;
+            outline: none;
+            border-radius: 8px;
+            box-shadow: 8px 5px 8px #333333;
+        }
+
+        h1{
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+            color: rgb(3, 201, 201);
+        }
+
+        #value{
+            background-color: transparent;
+            color: #ddd;
+            padding: 15px;
+            width: 60%;
+            margin-left: 20%;
+            margin-bottom: 25px;
+            outline: 0;
+            border: 2px solid #666;
+            border-radius: 10px;
+            box-shadow: inset 0 0 2px 2px #dddddd93;
+            font-size: 1.2rem;
+            font-weight: 100;
+        }
+
+        button{
+            border: none;
+            outline: none;
+            background: linear-gradient(aqua, rgba(0, 255, 255, 0.438));
+            width: 90px;
+            height: 40px;
+            margin-left: 13px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        button:hover{
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+     <div class="container">
+        <h1>Hello!! Choose your lucky number</h1>
+        <div id="value">0</div>
+        <button id="click-btn">Click Me</button>
+        <button id="reset-btn">Reset</button>
+     </div>
+
+     <script src="script.js"></script>
+</body>
+</html>
